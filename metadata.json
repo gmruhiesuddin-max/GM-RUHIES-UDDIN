@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix PONGU Offline Memo \u0026 Diagnostic Desk",
+  "description": "Offline-first encrypted medical memo, billing, return management, and diagnostic service catalog desktop application for PONGU (30 Years Experience).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
